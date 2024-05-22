@@ -71,7 +71,7 @@ For more information about Lua Language Server, check out their [wiki](https://l
 
 ## Modules
 
-### [Grid]()
+### [Grid](https://github.com/JJSax/lautile/wiki/Grid)
 
 The `Grid` module is the foundation of this library.
 
@@ -80,10 +80,10 @@ tile = grid(4, 5) -- returns tile at position x=4, y=5
 ```
 
 It allows the indexing of tiles via a call method.
-You can pass in custom tile classes, a width and height and allow strict mode.  Learn more [here]()
+You can pass in custom tile classes, a width and height and allow strict mode.  Learn more [here](https://github.com/JJSax/lautile/wiki/Grid)
 
 
-### [Tile]()
+### [Tile](https://github.com/JJSax/lautile/wiki/Tile)
 
 The `Tile` module represents the basic unit in the grid. It includes methods for interacting with neighboring tiles:
 
@@ -91,12 +91,12 @@ The `Tile` module represents the basic unit in the grid. It includes methods for
 
 These modules implement specific pathfinding algorithms.
 
-- [Pathfinding]()
+- [Pathfinding](https://github.com/JJSax/lautile/wiki/Pathfinding)
 This module is useful if you want to implement your own pathfinding algorithm.  You can inherit from this to reduce boilerplate.
  
-- [dfs]() - This is the Depth First Search module
-- [bfs]() - This is the Breadth First Search module
-- [astar]() - This is the Astar module
+- dfs - This is the Depth First Search module
+- bfs - This is the Breadth First Search module
+- astar - This is the Astar module
 
 
 This wiki serves as a high-level overview. For more detailed information and advanced usage, please refer to the module-specific pages linked above.
