@@ -2,6 +2,8 @@
 
 This section will guide you through the basic steps to use the pathfinding algorithms provided by the pathfinding portion of Luatile. We'll cover how to initialize a grid, create a pathfinding instance, and retrieve the computed path.
 
+We will be using the [Depth First Search](https://www.wikiwand.com/en/Depth-first_search) for this example, but this library also includes [Breadth First Search](https://www.wikiwand.com/en/Breadth-first_search) and [Astar](https://www.wikiwand.com/en/A*_search_algorithm).  They all work in different ways, most likely you'll want Astar.
+
 ### Step 1: Create a Grid
 
 First, create a grid and populate it with tiles. The `Grid` class handles the creation and management of 2D grids, while `Tile` represents individual cells within the grid.
