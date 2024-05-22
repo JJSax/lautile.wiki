@@ -9,7 +9,7 @@ This is the main portion of this library. It offers methods to interact with the
 ### Properties
 
 - `tiles`: The collection of nodes.
-- `defaultTile`: The default tile to use.  When none is specified, it uses the default [tile]()
+- `defaultTile`: The default tile to use.  When none is specified, it uses the default [tile](https://github.com/JJSax/lautile/wiki/Tile)
 - `tileList`: A list of all tiles. Used internally.
 - `strict`: Whether new cell creations can happen.
 - `_VERSION`: The version of the Grid class.
